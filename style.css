@@ -1,0 +1,40 @@
+
+table {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+th, td {
+    border: 1px solid #4CAF50;
+    padding: 8px;
+  }
+th{
+    background-color: #f79090;
+}
+table{
+    width: 60%;
+}
+tr:nth-child(even) {
+    background-color: #65cdf7;
+  }
+  th, td:hover {
+    background-color: red;
+  }
+  h1 {
+    font-size: Arial
+  }
+  p {
+      font-size: Helvetica
+  }
+  body{
+    background-image: url('крутой_кот.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-attachment: local;
+    background-color: rgb(180, 219, 255);
+  }
+  img{
+    width: 100px;
+    height: 150px;
+  }
